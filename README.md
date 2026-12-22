@@ -1,9 +1,9 @@
-![build-test](https://github.com/benday-inc/deploy-ef-core-migration/workflows/build-test/badge.svg)
+[![build-test](https://github.com/benday-inc/deploy-ef-core-migration/actions/workflows/test.yml/badge.svg)](https://github.com/benday-inc/deploy-ef-core-migration/actions/workflows/test.yml)
 
 # Deploy Entity Framework Core Migrations from a DLL
 
 Written by Benjamin Day  
-Pluralsight Author | Microsoft MVP | Scrum.org Professional Scrum Trainer  
+Pluralsight Author | Microsoft MVP  
 https://www.benday.com  
 https://www.honestcheetah.com  
 info@benday.com  
@@ -62,3 +62,10 @@ To deploy entity framework migrations:
 
 ### Outputs
 - None
+
+## Other GitHub Actions from Benjamin Day Consulting
+
+- [set-property-value-in-appsettings](https://github.com/benday-inc/set-property-value-in-appsettings): set a property value in a JSON file
+- [edit-dbconnstr-in-appsettings](https://github.com/benday-inc/edit-dbconnstr-in-appsettings): set a connection string in appsettings.json
+- [download-latest-artifact](https://github.com/benday-inc/download-latest-artifact): download the latest artifact from another workflow
+- [download-artifact](https://github.com/benday-inc/download-artifact): download an artifact from a specific workflow run
